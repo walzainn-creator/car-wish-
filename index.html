@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#102238">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="مغسلة">
+<title>سجل مغسلة السيارات</title>
+<style>
+:root{--bg:#0b1624;--panel:#14263a;--panel2:#1c344d;--line:#2b4862;--txt:#f5f8fc;--muted:#b3c4d4;--green:#39d5a2;--gold:#ffc857;--red:#ff7788;--blue:#67c5f2}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(160deg,#091522,#12263a);color:var(--txt);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif}
+header{background:#102238;border-bottom:1px solid var(--line);padding:13px 12px;position:sticky;top:0;z-index:4}
+.top{max-width:760px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:10px}h1{font-size:19px;margin:0}.sub{font-size:12px;color:var(--muted);margin-top:3px}
+button,input,select,textarea{font:inherit}button{cursor:pointer}.lang{background:var(--gold);border:0;border-radius:10px;padding:9px 12px;font-weight:800;color:#1b2632}
+main{max-width:760px;margin:14px auto;padding:0 11px 32px}.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.stat,.panel{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:12px;min-width:0}.stat span{display:block;color:var(--muted);font-size:12px}.stat b{display:block;font-size:clamp(19px,5vw,24px);margin-top:4px;overflow-wrap:anywhere}.green{color:var(--green)}.gold{color:var(--gold)}.red{color:var(--red)}.blue{color:var(--blue)}
+.panel{margin-top:11px}h2{font-size:17px;margin:0 0 11px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:9px}label{display:block;color:var(--muted);font-size:13px;margin-bottom:5px}input,select,textarea{width:100%;min-height:45px;padding:10px;border-radius:10px;border:1px solid var(--line);background:#0c1b2b;color:var(--txt);outline:none;min-width:0}textarea{min-height:65px}.full{grid-column:1/-1}.btnrow{display:flex;gap:7px;flex-wrap:wrap;margin-top:11px}.btn{border:1px solid var(--line);border-radius:10px;background:var(--panel2);color:var(--txt);padding:10px 12px;font-weight:700;flex:1;min-width:0}.primary{background:var(--green);color:#08251d;border-color:var(--green)}.wa{background:#20b96c;color:#062416;border-color:#20b96c}.small{padding:7px 9px;font-size:12px;flex:0 0 auto}.list{display:grid;gap:8px}.item{background:#0d1d2e;border:1px solid var(--line);border-radius:12px;padding:10px;display:grid;gap:7px;min-width:0}.itemtop{display:flex;justify-content:space-between;gap:7px;align-items:center;flex-wrap:wrap}.item b{font-size:14px;overflow-wrap:anywhere}.muted{color:var(--muted);font-size:12px;line-height:1.55;overflow-wrap:anywhere}.badge{display:inline-block;border-radius:20px;padding:4px 8px;font-size:11px;font-weight:800;background:#27445d}.badge.paid{background:#164b3e;color:#8ff0ce}.badge.due{background:#5b2631;color:#ffc0c9}.badge.family{background:#51401c;color:#ffe09a}.empty{text-align:center;color:var(--muted);padding:17px}.tabs{display:flex;gap:6px;margin:11px 0;overflow-x:auto;padding-bottom:2px}.tab{white-space:nowrap;background:var(--panel2);color:var(--txt);border:1px solid var(--line);border-radius:9px;padding:9px 10px;font-size:13px}.tab.active{background:var(--gold);color:#202a33;border-color:var(--gold);font-weight:800}.note{font-size:12px;color:var(--muted);line-height:1.65}.signature{text-align:center;color:#8297ac;font-size:11px;margin:18px 0}.hidden{display:none!important}.hint{padding:9px;border-radius:10px;background:#1a3046;color:#c5d7e8;font-size:12px;line-height:1.6}
+@media(max-width:380px){h1{font-size:16px}.formgrid{grid-template-columns:1fr}.full{grid-column:auto}.stat{padding:10px}.tabs{gap:5px}.tab{padding:8px;font-size:12px}}
+</style>
+</head>
+<body>
+<header><div class="top"><div><h1 id="appTitle">سجل مغسلة السيارات</h1><div class="sub" id="subtitle">تسجيل سريع • حساب العملاء وحساب العائلة منفصلان</div></div><button class="lang" id="langBtn">বাংলা</button></div></header>
+<main>
+ <section id="pinGate" class="panel" style="margin-top:0;text-align:center"><h2 data-ar="الإجمالي الشهري والسجلات مقفلة" data-bn="মাসিক মোট ও রেকর্ড লক করা আছে">الإجمالي الشهري والسجلات مقفلة</h2><p class="note" data-ar="المجموع اليومي ظاهر. الإجمالي الشهري وسجل اليوم والبحث والنسخ الاحتياطي تظهر بعد إدخال رمز الإدارة." data-bn="দৈনিক মোট দেখা যাবে। মাসিক মোট, রেকর্ড ও ব্যাকআপ দেখতে ব্যবস্থাপনা কোড দিন।">المجموع اليومي ظاهر. الإجمالي الشهري وسجل اليوم والبحث والنسخ الاحتياطي تظهر بعد إدخال رمز الإدارة.</p><button class="btn primary" id="unlockBtn" style="max-width:260px" data-ar="دخول الإدارة بالرمز" data-bn="কোড দিয়ে ম্যানেজমেন্ট">دخول الإدارة بالرمز</button></section>
+ <div id="totalsArea">
+ <div class="stats">
+  <div class="stat"><span data-ar="سيارات العملاء اليوم" data-bn="আজকের গ্রাহকের গাড়ি">سيارات العملاء اليوم</span><b id="carsCount">0</b></div>
+  <div class="stat"><span data-ar="المبالغ المحصلة من العملاء" data-bn="গ্রাহকদের কাছ থেকে আদায়">المبالغ المحصلة من العملاء</span><b class="green" id="collected">0.000</b></div>
+  <div class="stat"><span data-ar="كاش" data-bn="নগদ">كاش</span><b id="cashTotal">0.000</b></div>
+  <div class="stat"><span data-ar="فيزا" data-bn="কার্ড">فيزا</span><b id="cardTotal">0.000</b></div>
+  <div class="stat"><span data-ar="تحويل" data-bn="ব্যাংক ট্রান্সফার">تحويل</span><b id="transferTotal">0.000</b></div>
+  <div class="stat"><span data-ar="مبالغ العملاء غير المدفوعة" data-bn="গ্রাহকের বকেয়া">مبالغ العملاء غير المدفوعة</span><b class="red" id="dueTotal">0.000</b></div>
+  <div class="stat"><span data-ar="تحويل غير مؤكد (قال إنه حوّل)" data-bn="ট্রান্সফার নিশ্চিত নয়">تحويل غير مؤكد (قال إنه حوّل)</span><b class="red" id="claimedTotal">0.000</b></div>
+  <div class="stat"><span data-ar="سيارات حساب العائلة" data-bn="পরিবারের হিসাবের গাড়ি">سيارات حساب العائلة</span><b class="gold" id="familyCount">0</b></div>
+  <div class="stat"><span data-ar="إجمالي حساب العائلة (منفصل)" data-bn="পরিবারের আলাদা হিসাব">إجمالي حساب العائلة (منفصل)</span><b class="gold" id="familyTotal">0.000</b></div>
+ </div>
+ <div id="monthArea" class="hidden"><div class="stats" style="margin-top:8px">
+  <div class="stat"><span data-ar="إجمالي الشهر (المحصّل فعلياً)" data-bn="এই মাসের মোট আদায়">إجمالي الشهر (المحصّل فعلياً)</span><b class="green" id="monthTotal">0.000</b></div>
+  <div class="stat"><span data-ar="معلّق هذا الشهر (غير مدفوع + غير مؤكد)" data-bn="এই মাসের বকেয়া">معلّق هذا الشهر (غير مدفوع + غير مؤكد)</span><b class="red" id="monthPending">0.000</b></div>
+ </div></div>
+ <div class="btnrow hidden" id="lockRow"><button class="btn small" id="lockBtn" data-ar="قفل الإدارة" data-bn="ম্যানেজমেন্ট লক">قفل الإدارة</button></div>
+ </div>
+ <div id="reportBanner" class="hint hidden" style="margin:11px 0;text-align:center"><b>⏰ حان وقت التقرير اليومي</b><br>اضغط الزر في الأسفل: «إرسال تقرير اليوم إلى المدير» ثم اضغط إرسال في واتساب.</div>
+ <div class="tabs">
+  <button class="tab active" data-page="add" data-ar="تسجيل سيارة" data-bn="গাড়ি যোগ">تسجيل سيارة</button>
+  <button class="tab protectedTab hidden" data-page="today" data-ar="سجل اليوم" data-bn="আজকের তালিকা">سجل اليوم</button>
+  <button class="tab protectedTab hidden" data-page="all" data-ar="بحث / الأيام السابقة" data-bn="খুঁজুন / আগের দিন">بحث / الأيام السابقة</button>
+  <button class="tab protectedTab hidden" data-page="backup" data-ar="نسخة احتياطية" data-bn="ব্যাকআপ">نسخة احتياطية</button>
+ </div>
+ <section id="add" class="panel">
+  <h2 data-ar="تسجيل عملية غسيل" data-bn="গাড়ি ধোয়ার তথ্য লিখুন">تسجيل عملية غسيل</h2>
+  <div class="formgrid">
+   <div><label data-ar="نوع الحساب" data-bn="হিসাবের ধরন">نوع الحساب</label><select id="accountType"><option value="customer" data-ar="عميل عادي" data-bn="সাধারণ গ্রাহক">عميل عادي</option><option value="family" data-ar="حساب العائلة" data-bn="পরিবারের হিসাব">حساب العائلة</option></select></div>
+   <div><label data-ar="التاريخ" data-bn="তারিখ">التاريخ</label><input id="date" type="date"></div>
+   <div><label data-ar="قيمة الغسيل (ريال)" data-bn="ধোয়ার মূল্য (রিয়াল)">قيمة الغسيل (ريال)</label><input id="price" type="number" min="0.001" step="0.001" inputmode="decimal" placeholder="1.500"></div>
+   <div id="paymentWrap"><label data-ar="طريقة الدفع" data-bn="পেমেন্টের ধরন">طريقة الدفع</label><select id="payment">
+    <option value="cash" data-ar="كاش" data-bn="নগদ">كاش</option><option value="card" data-ar="فيزا / بطاقة" data-bn="কার্ড">فيزا / بطاقة</option><option value="transfer" data-ar="تحويل بنكي (تم التأكد من وصوله)" data-bn="ব্যাংক ট্রান্সফার (নিশ্চিত)">تحويل بنكي (تم التأكد من وصوله)</option><option value="claimed" data-ar="قال إنه حوّل (لم يتم التأكد)" data-bn="বলেছে ট্রান্সফার করেছে (নিশ্চিত নয়)">قال إنه حوّل (لم يتم التأكد)</option><option value="due" data-ar="لم يدفع / سيدفع لاحقاً" data-bn="এখনও টাকা দেয়নি">لم يدفع / سيدفع لاحقاً</option>
+   </select></div>
+   <div id="plateWrap"><label data-ar="رقم لوحة السيارة" data-bn="গাড়ির নম্বর প্লেট">رقم لوحة السيارة</label><input id="plate" placeholder="مثال: 1234 / رقم اللوحة" autocomplete="off"></div>
+   <div id="phoneWrap"><label data-ar="رقم هاتف التواصل" data-bn="যোগাযোগের ফোন">رقم هاتف التواصل</label><input id="phone" type="tel" inputmode="tel" placeholder="اللوحة أو الهاتف"></div>
+   <div class="full"><label data-ar="ملاحظة (نوع السيارة أو تفاصيل)" data-bn="নোট (গাড়ির ধরন বা বিবরণ)">ملاحظة (نوع السيارة أو تفاصيل)</label><input id="details" placeholder="اختياري"></div>
+  </div>
+  <div class="hint" id="familyHint" style="display:none;margin-top:10px" data-ar="هذا السجل يذهب إلى حساب العائلة المستقل فقط، ولا يدخل ضمن إيرادات المغسلة أو مبالغ العملاء غير المدفوعة." data-bn="এই রেকর্ড শুধু পরিবারের আলাদা হিসাবে যাবে। এটি গাড়ি ধোয়ার আয় বা গ্রাহকের বকেয়ার মধ্যে যোগ হবে না।">هذا السجل يذهب إلى حساب العائلة المستقل فقط، ولا يدخل ضمن إيرادات المغسلة أو مبالغ العملاء غير المدفوعة.</div>
+  <div class="hint" id="dueHint" style="display:none;margin-top:10px" data-ar="هذه العملية لن تُحسب مدفوعة. اكتب رقم اللوحة أو رقم الهاتف (واحد منهما على الأقل) لتتم المتابعة. تُسجَّل كمدفوعة فقط من الإدارة بعد التأكد من وصول المبلغ وطريقة الدفع." data-bn="এটি পরিশোধিত হিসেবে গণনা হবে না। নম্বর প্লেট বা ফোন (অন্তত একটি) লিখুন। টাকা নিশ্চিত হলে ম্যানেজমেন্ট পরিশোধ নথিভুক্ত করবে।">هذه العملية لن تُحسب مدفوعة. اكتب رقم اللوحة أو رقم الهاتف (واحد منهما على الأقل) لتتم المتابعة. تُسجَّل كمدفوعة فقط من الإدارة بعد التأكد من وصول المبلغ وطريقة الدفع.</div>
+  <div class="btnrow"><button class="btn primary" id="save">حفظ العملية</button><button class="btn" id="reset">مسح الحقول</button></div>
+  <div class="btnrow"><button class="btn hidden" id="installBtn">📲 تثبيت التطبيق على الشاشة الرئيسية</button></div>
+  <div class="btnrow"><button class="btn wa" style="padding:14px;font-size:15px" id="sendManager" data-ar="📲 إرسال تقرير اليوم إلى واتساب 94705916" data-bn="📲 আজকের রিপোর্ট হোয়াটসঅ্যাপে পাঠান">📲 إرسال تقرير اليوم إلى واتساب 94705916</button></div>
+ </section>
+ <section id="today" class="panel hidden"><h2 data-ar="عمليات اليوم" data-bn="আজকের হিসাব">عمليات اليوم</h2><div id="todayList" class="list"></div><div class="btnrow"><button class="btn wa" id="shareToday">إرسال ملخص اليوم عبر واتساب</button></div></section>
+ <section id="all" class="panel hidden"><h2 data-ar="البحث في السجلات" data-bn="রেকর্ড খুঁজুন">البحث في السجلات</h2><div class="formgrid"><div><label data-ar="اختر التاريخ" data-bn="তারিখ নির্বাচন করুন">اختر التاريخ</label><input id="searchDate" type="date"></div><div><label data-ar="بحث برقم اللوحة أو الهاتف أو الاسم" data-bn="প্লেট / ফোন / নাম দিয়ে খুঁজুন">بحث برقم اللوحة أو الهاتف أو الاسم</label><input id="searchText" placeholder="بحث"></div></div><div id="allList" class="list" style="margin-top:12px"></div></section>
+ <section id="backup" class="panel hidden"><h2 data-ar="حفظ ونقل البيانات" data-bn="তথ্য সংরক্ষণ ও স্থানান্তর">حفظ ونقل البيانات</h2><p class="note" data-ar="البيانات تحفظ على هذا الهاتف وفي المتصفح. لنقلها إلى هاتف آخر، نزّل النسخة الاحتياطية ثم استوردها هناك. هذه النسخة لا تحتاج إلى اتصال دائم بالإنترنت بعد فتح الملف، ولا تزامن تلقائي بين الهواتف." data-bn="তথ্য এই ফোনের ব্রাউজারে থাকবে। অন্য ফোনে নিতে ব্যাকআপ ডাউনলোড করে সেখানে ইমপোর্ট করুন। ফাইল খোলার পর এটি অফলাইনেও চলতে পারে; ফোনগুলোর মধ্যে স্বয়ংক্রিয় সিঙ্ক নেই।">البيانات تحفظ على هذا الهاتف وفي المتصفح. لنقلها إلى هاتف آخر، نزّل النسخة الاحتياطية ثم استوردها هناك. هذه النسخة لا تحتاج إلى اتصال دائم بالإنترنت بعد فتح الملف، ولا تزامن تلقائي بين الهواتف.</p><div class="btnrow"><button class="btn primary" id="export">تنزيل نسخة احتياطية</button><label class="btn" style="text-align:center;cursor:pointer">استيراد نسخة<input id="import" type="file" accept=".json,application/json" hidden></label><button class="btn" id="csv">تصدير CSV</button></div>
+ <div class="panel" style="margin-top:12px;background:var(--panel2)"><h2 data-ar="المزامنة مع جدول الشهر (Google Sheets)" data-bn="মাসিক টেবিলের সাথে সিঙ্ক (Google Sheets)">المزامنة مع جدول الشهر (Google Sheets)</h2><p class="note" data-ar="يعمل التطبيق بدون إنترنت. عند توفر الإنترنت تُرسل العمليات الجديدة والمعدّلة تلقائياً إلى جدول Google، وتُنشأ ورقة لكل شهر." data-bn="অ্যাপ অফলাইনে চলে। ইন্টারনেট পেলে নতুন ও পরিবর্তিত রেকর্ড স্বয়ংক্রিয়ভাবে Google Sheet-এ যায়।">يعمل التطبيق بدون إنترنت. عند توفر الإنترنت تُرسل العمليات الجديدة والمعدّلة تلقائياً إلى جدول Google، وتُنشأ ورقة لكل شهر.</p>
+  <div class="grid"><div class="full"><label data-ar="رابط الجدول (Web App URL)" data-bn="Web App URL">رابط الجدول (Web App URL)</label><input id="syncUrl" type="url" dir="ltr" placeholder="https://script.google.com/macros/s/.../exec"></div><div class="full"><label data-ar="الرمز السري (نفس الموجود في السكربت)" data-bn="গোপন কোড">الرمز السري (نفس الموجود في السكربت)</label><input id="syncToken" type="text" dir="ltr"></div></div>
+  <div class="btnrow"><button class="btn primary" id="saveSync" data-ar="حفظ الإعدادات ومزامنة" data-bn="সেভ ও সিঙ্ক">حفظ الإعدادات ومزامنة</button><button class="btn" id="syncNowBtn" data-ar="مزامنة الآن" data-bn="এখনই সিঙ্ক">مزامنة الآن</button></div>
+  <div class="hint" id="syncStatus" style="margin-top:10px"></div></div>
+</section>
+ <div class="signature">Designed by <b>Wail Elzain</b></div>
+</main>
+<script>
+const STORE='car_wash_register_bilingual_v2';let rows=load(),lang='ar';
+function load(){try{return JSON.parse(localStorage.getItem(STORE))||[]}catch(e){return []}}
+function persist(){localStorage.setItem(STORE,JSON.stringify(rows));render();queueSync()}
+const $=id=>document.getElementById(id);
+function localDate(){let d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+let today=localDate();$('date').value=today;$('searchDate').value=today;
+function refreshToday(){let t=localDate();if(t!==today){today=t;$('date').value=today;$('searchDate').value=today;render()}}
+setInterval(refreshToday,30000);document.addEventListener('visibilitychange',()=>{if(!document.hidden){refreshToday();checkReportTime();queueSync()}});
+const labels={claimed:{ar:'قال إنه حوّل (غير مؤكد)',bn:'ট্রান্সফার বলেছে (নিশ্চিত নয়)'},cash:{ar:'كاش',bn:'নগদ'},card:{ar:'فيزا / بطاقة',bn:'কার্ড'},transfer:{ar:'تحويل',bn:'ব্যাংক ট্রান্সফার'},due:{ar:'لم يتم الدفع',bn:'বাকি'},family:{ar:'حساب العائلة',bn:'পরিবারের হিসাব'}};
+function tr(ar,bn){return lang==='ar'?ar:bn}
+function setLang(){document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';$('langBtn').textContent=lang==='ar'?'বাংলা':'العربية';document.querySelectorAll('[data-ar]').forEach(x=>{x.textContent=x.dataset[lang]});$('appTitle').textContent=tr('سجل مغسلة السيارات','গাড়ি ধোয়ার হিসাব');$('subtitle').textContent=tr('تسجيل سريع • حساب العملاء وحساب العائلة منفصلان','সহজ হিসাব • গ্রাহক ও পরিবারের হিসাব আলাদা');$('save').textContent=tr('حفظ العملية','সংরক্ষণ');$('reset').textContent=tr('مسح الحقول','ফর্ম মুছুন');$('shareToday').textContent=tr('إرسال ملخص اليوم إلى المدير','ম্যানেজারকে আজকের রিপোর্ট পাঠান');$('export').textContent=tr('تنزيل نسخة احتياطية','ব্যাকআপ ডাউনলোড');$('csv').textContent=tr('تصدير CSV','CSV ডাউনলোড');updateFormMode()}
+$('langBtn').onclick=()=>{lang=lang==='ar'?'bn':'ar';setLang();render()};
+document.querySelectorAll('[data-page]').forEach(b=>b.onclick=()=>{if(b.classList.contains('protectedTab')&&!reportsUnlocked)return;document.querySelectorAll('[data-page]').forEach(x=>x.classList.toggle('active',x===b));['add','today','all','backup'].forEach(id=>$(id).classList.toggle('hidden',id!==b.dataset.page));render()});
+function updateFormMode(){let fam=$('accountType').value==='family',due=['due','claimed'].includes($('payment').value);$('paymentWrap').classList.toggle('hidden',fam);$('plateWrap').classList.toggle('hidden',fam);$('phoneWrap').classList.toggle('hidden',fam);$('familyHint').style.display=fam?'block':'none';$('dueHint').style.display=(!fam&&due)?'block':'none'}
+$('accountType').onchange=updateFormMode;$('payment').onchange=updateFormMode;
+function fmt(n){return Number(n||0).toFixed(3)}
+function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function dayStats(date){let a=rows.filter(x=>x.date===date),customers=a.filter(x=>x.account!=='family'),family=a.filter(x=>x.account==='family'),sum=(arr,k)=>arr.filter(x=>x.payment===k).reduce((s,x)=>s+Number(x.price),0);return {a,customers,family,cash:sum(customers,'cash'),card:sum(customers,'card'),transfer:sum(customers,'transfer'),due:sum(customers,'due'),claimed:sum(customers,'claimed'),familySum:family.reduce((s,x)=>s+Number(x.price),0),collected:sum(customers,'cash')+sum(customers,'card')+sum(customers,'transfer')}}
+function monthStats(){let m=today.slice(0,7),a=rows.filter(x=>x.date&&x.date.startsWith(m)&&x.account!=='family'),sum=k=>a.filter(x=>x.payment===k).reduce((t,x)=>t+Number(x.price),0);return {collected:sum('cash')+sum('card')+sum('transfer'),pending:sum('due')+sum('claimed'),cash:sum('cash'),card:sum('card'),transfer:sum('transfer'),due:sum('due'),claimed:sum('claimed'),cars:a.length}}
+function updateStats(){let ms=monthStats();$('monthTotal').textContent=fmt(ms.collected);$('monthPending').textContent=fmt(ms.pending);$('claimedTotal').textContent=fmt(dayStats(today).claimed);let s=dayStats(today);$('carsCount').textContent=s.customers.length;$('collected').textContent=fmt(s.collected);$('cashTotal').textContent=fmt(s.cash);$('cardTotal').textContent=fmt(s.card);$('transferTotal').textContent=fmt(s.transfer);$('dueTotal').textContent=fmt(s.due);$('familyCount').textContent=s.family.length;$('familyTotal').textContent=fmt(s.familySum)}
+function itemHTML(x){let fam=x.account==='family',due=x.payment==='due'||x.payment==='claimed';let details=fam?tr('حساب العائلة — خارج إيرادات المغسلة','পরিবারের হিসাব — গাড়ি ধোয়ার আয়ের বাইরে'):`${tr('لوحة','প্লেট')}: ${esc(x.plate||'—')} ${x.phone?'• '+tr('هاتف','ফোন')+': '+esc(x.phone):''} ${x.customer?'• '+esc(x.customer):''}`;return `<div class="item"><div class="itemtop"><b>${fam?tr('غسيل عائلي','পরিবারের গাড়ি ধোয়া'):esc(x.customer||tr('عميل','গ্রাহক'))}</b><span class="badge ${fam?'family':due?'due':'paid'}">${fam?labels.family[lang]:labels[x.payment][lang]}</span></div><div class="itemtop"><span class="muted">${esc(x.date)} • ${details}</span><b>${fmt(x.price)} ر.ع</b></div>${x.details?`<div class="muted">${esc(x.details)}</div>`:''}<div class="btnrow"><button class="btn small" onclick="editRow('${x.id}')">${tr('تعديل','সম্পাদনা')}</button>${!fam&&due?`<button class="btn small" onclick="markPaid('${x.id}')">${tr('تسجيل الدفع','পেমেন্ট নথিভুক্ত')}</button>`:''}<button class="btn small" onclick="removeRow('${x.id}')">${tr('حذف','মুছুন')}</button></div></div>`}
+function render(){updateStats();let s=dayStats(today);$('todayList').innerHTML=s.a.length?[...s.a].sort((a,b)=>b.created-a.created).map(itemHTML).join(''):`<div class="empty">${tr('لا توجد عمليات مسجلة اليوم.','আজ কোনো রেকর্ড নেই।')}</div>`;let d=$('searchDate').value,q=$('searchText').value.trim().toLowerCase();let found=rows.filter(x=>(!d||x.date===d)&&(!q||[x.plate,x.phone,x.customer,x.details].join(' ').toLowerCase().includes(q))).sort((a,b)=>b.date.localeCompare(a.date)||b.created-a.created);$('allList').innerHTML=found.length?found.map(itemHTML).join(''):`<div class="empty">${tr('لا توجد نتائج.','কোনো ফলাফল নেই।')}</div>`}
+function clearForm(){$('accountType').value='customer';$('date').value=localDate();$('price').value='';$('payment').value='cash';$('plate').value='';$('phone').value='';$('details').value='';$('save').textContent=tr('حفظ العملية','সংরক্ষণ');delete $('save').dataset.edit;updateFormMode()}
+$('reset').onclick=clearForm;
+$('save').onclick=()=>{let fam=$('accountType').value==='family',price=Number($('price').value),payment=fam?'family':$('payment').value,plate=$('plate').value.trim();if(!Number.isFinite(price)||price<=0){alert(tr('أدخل قيمة الغسيل.','ধোয়ার মূল্য লিখুন।'));return}if(!fam&&(payment==='due'||payment==='claimed')&&!plate&&!$('phone').value.trim()){alert(tr('اكتب رقم اللوحة أو رقم الهاتف (واحد منهما على الأقل) عند عدم الدفع أو التحويل غير المؤكد.','টাকা না দিলে বা ট্রান্সফার নিশ্চিত না হলে নম্বর প্লেট বা ফোন (অন্তত একটি) লিখুন।'));$('plate').focus();return}
+let editId=$('save').dataset.edit,obj={id:editId||String(Date.now())+Math.random(),account:fam?'family':'customer',date:$('date').value||localDate(),price,payment,plate:fam?'':plate,phone:fam?'':$('phone').value.trim(),customer:'',details:$('details').value.trim(),created:Date.now()};if(editId){let i=rows.findIndex(x=>x.id===editId);if(i>=0)rows[i]=obj;delete $('save').dataset.edit}else rows.push(obj);persist();clearForm();alert(tr('تم حفظ العملية.','রেকর্ড সংরক্ষণ হয়েছে।'))};
+window.editRow=id=>{let x=rows.find(r=>r.id===id);if(!x)return;$('accountType').value=x.account||'customer';$('date').value=x.date;$('price').value=x.price;$('payment').value=x.payment==='family'?'cash':x.payment;$('plate').value=x.plate||'';$('phone').value=x.phone||'';$('details').value=x.details||'';$('save').dataset.edit=id;$('save').textContent=tr('حفظ التعديل','পরিবর্তন সংরক্ষণ');updateFormMode();document.querySelector('[data-page="add"]').click();window.scrollTo({top:0,behavior:'smooth'})};
+window.markPaid=id=>{let x=rows.find(r=>r.id===id);if(!x)return;let choice=prompt(tr('طريقة الدفع: 1 كاش، 2 فيزا، 3 تحويل','পেমেন্ট: 1 নগদ, 2 কার্ড, 3 ট্রান্সফার'));let map={'1':'cash','2':'card','3':'transfer'};if(!map[choice])return;x.payment=map[choice];persist()};
+window.removeRow=id=>{if(confirm(tr('حذف هذا السجل؟','এই রেকর্ড মুছবেন?'))){rows=rows.filter(x=>x.id!==id);persist()}};
+$('searchDate').onchange=render;$('searchText').oninput=render;
+const MANAGER_PHONE='96894705916',REPORT_HOUR=23,REPORT_MIN=30;
+function summaryText(){let s=dayStats(today),m=monthStats(),lines=[`🚗 ${tr('تقرير مغسلة السيارات','গাড়ি ধোয়ার দৈনিক হিসাব')} - ${today}`,`${tr('سيارات العملاء','গ্রাহকের গাড়ি')}: ${s.customers.length}`,`${tr('المحصّل فعلياً اليوم','আজ আদায়')}: ${fmt(s.collected)} OMR`,`- ${tr('كاش','নগদ')}: ${fmt(s.cash)} OMR`,`- ${tr('فيزا','কার্ড')}: ${fmt(s.card)} OMR`,`- ${tr('تحويل مؤكد','নিশ্চিত ট্রান্সফার')}: ${fmt(s.transfer)} OMR`,`- ${tr('لم يدفع / لاحقاً','বকেয়া')}: ${fmt(s.due)} OMR`,`- ${tr('قال إنه حوّل (غير مؤكد)','ট্রান্সফার বলেছে (নিশ্চিত নয়)')}: ${fmt(s.claimed)} OMR`,'',...(reportsUnlocked?[`${tr('إجمالي الشهر المحصّل','মাসের মোট আদায়')}: ${fmt(m.collected)} OMR`,`${tr('معلّق هذا الشهر','মাসের বকেয়া')}: ${fmt(m.pending)} OMR`,'']:[]),`${tr('حساب العائلة (منفصل)','পরিবারের আলাদা হিসাব')}: ${s.family.length} ${tr('سيارة','গাড়ি')} / ${fmt(s.familySum)} OMR`,'',tr('بحاجة لمتابعة:','ফলো-আপ দরকার:')];let due=s.customers.filter(x=>x.payment==='due'||x.payment==='claimed');if(!due.length)lines.push(tr('لا يوجد','কিছু নেই'));else due.forEach((x,i)=>lines.push(`${i+1}. ${x.payment==='claimed'?tr('قال إنه حوّل','ট্রান্সফার বলেছে'):tr('لم يدفع','বকেয়া')} | ${tr('اللوحة','প্লেট')}: ${x.plate||'—'} | ${tr('هاتف','ফোন')}: ${x.phone||'—'} | ${fmt(x.price)} OMR`));return lines.join('\n')}
+function sendToManager(){try{localStorage.setItem('cw_report_sent',today)}catch(_){}$('reportBanner').classList.add('hidden');location.href='https://wa.me/'+MANAGER_PHONE+'?text='+encodeURIComponent(summaryText())}
+$('shareToday').onclick=sendToManager;$('sendManager').onclick=sendToManager;
+function checkReportTime(){let d=new Date(),late=d.getHours()*60+d.getMinutes()>=REPORT_HOUR*60+REPORT_MIN,sent=false;try{sent=localStorage.getItem('cw_report_sent')===localDate()}catch(_){}$('reportBanner').classList.toggle('hidden',!(late&&!sent))}
+setInterval(checkReportTime,30000);
+function download(name,data,type){let a=document.createElement('a'),u=URL.createObjectURL(new Blob([data],{type}));a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}
+$('export').onclick=()=>download('car-wash-backup.json',JSON.stringify(rows,null,2),'application/json');
+$('import').onchange=async e=>{try{let a=JSON.parse(await e.target.files[0].text());if(!Array.isArray(a))throw 0;if(confirm(tr('سيتم استبدال السجلات الحالية. متابعة؟','বর্তমান রেকর্ড বদলে যাবে। চালিয়ে যাবেন?'))){rows=a;localStorage.setItem(STORE,JSON.stringify(rows));render()}}catch(_){alert(tr('ملف النسخة غير صالح.','ব্যাকআপ ফাইল সঠিক নয়।'))}e.target.value=''};
+$('csv').onclick=()=>{let lines=[['Date','Account','Price OMR','Payment','Plate','Phone','Customer','Details'],...rows.map(x=>[x.date,x.account||'customer',x.price,x.payment,x.plate,x.phone,x.customer,x.details])];download('car-wash-records.csv','\ufeff'+lines.map(r=>r.map(v=>'"'+String(v||'').replace(/"/g,'""')+'"').join(',')).join('\r\n'),'text/csv;charset=utf-8')};
+
+let reportsUnlocked=false;
+function lockTotals(){reportsUnlocked=false;$('monthArea').classList.add('hidden');$('lockRow').classList.add('hidden');$('pinGate').classList.remove('hidden');document.querySelectorAll('.protectedTab').forEach(x=>x.classList.add('hidden'));document.querySelector('[data-page="add"]').click()}
+$('unlockBtn').onclick=()=>{
+ const entered=prompt(tr('أدخل رمز الإدارة:','ম্যানেজমেন্ট কোড দিন:'));
+ if(entered===null)return;
+ if(entered.trim()==='976700'){
+  reportsUnlocked=true;
+  $('monthArea').classList.remove('hidden');$('lockRow').classList.remove('hidden');
+  $('pinGate').classList.add('hidden');
+  document.querySelectorAll('.protectedTab').forEach(x=>x.classList.remove('hidden'));
+  render();
+ }else alert(tr('الرمز غير صحيح.','কোড সঠিক নয়।'));
+};
+$('lockBtn').onclick=lockTotals;
+checkReportTime();
+
+
+/* ===== المزامنة مع Google Sheets (تعمل عند توفر الإنترنت فقط) ===== */
+const SYNC_KEY='cw_sync_v1';let syncing=false,syncTimer=null;
+function syncCfg(){try{return JSON.parse(localStorage.getItem(SYNC_KEY))||{}}catch(e){return {}}}
+function saveCfg(c){localStorage.setItem(SYNC_KEY,JSON.stringify(c))}
+function pendingChanges(){let c=syncCfg(),sy=c.synced||{},ids=new Set(rows.map(r=>r.id));return{up:rows.filter(r=>!sy[r.id]||sy[r.id].h!==JSON.stringify(r)),del:Object.keys(sy).filter(id=>!ids.has(id))}}
+function updateSyncUI(msg){let c=syncCfg(),p=pendingChanges(),n=p.up.length+p.del.length,el=$('syncStatus');if(!el)return;$('syncUrl').value=c.url||'';$('syncToken').value=c.token||'';let t;if(msg)t=msg;else if(!c.url)t=tr('لم يتم ربط الجدول بعد.','টেবিল সংযুক্ত নয়।');else if(!n)t=tr('✅ كل البيانات متزامنة مع الجدول.','✅ সব তথ্য সিঙ্ক হয়েছে।');else t=tr(`⏳ بانتظار المزامنة: ${n} عملية`+(navigator.onLine?'':' (لا يوجد إنترنت)'),`⏳ সিঙ্কের অপেক্ষায়: ${n}`);if(c.last)t+='\n'+tr('آخر مزامنة: ','সর্বশেষ সিঙ্ক: ')+new Date(c.last).toLocaleString();el.style.whiteSpace='pre-line';el.textContent=t}
+function queueSync(){clearTimeout(syncTimer);syncTimer=setTimeout(()=>syncNow(false),1500);updateSyncUI()}
+async function syncNow(manual){let c=syncCfg();if(syncing)return;if(!c.url){if(manual)updateSyncUI(tr('اكتب رابط الجدول أولاً.','আগে টেবিলের লিংক দিন।'));return}if(!navigator.onLine){updateSyncUI();return}
+ let p=pendingChanges();if(!p.up.length&&!p.del.length){updateSyncUI();return}
+ syncing=true;updateSyncUI(tr('جارٍ المزامنة...','সিঙ্ক হচ্ছে...'));
+ try{
+  let up=p.up.slice(),del=p.del.slice();
+  while(up.length||del.length){
+   let u=up.splice(0,100),d=del.splice(0,100);
+   let res=await fetch(c.url,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({token:c.token||'',upserts:u,deletes:d})});
+   let j=await res.json();if(!j.ok)throw new Error(j.error||'server');
+   c=syncCfg();c.synced=c.synced||{};u.forEach(r=>{c.synced[r.id]={h:JSON.stringify(r)}});d.forEach(id=>{delete c.synced[id]});c.last=Date.now();saveCfg(c)
+  }
+  syncing=false;updateSyncUI()
+ }catch(e){syncing=false;updateSyncUI(tr('تعذرت المزامنة (ستُعاد تلقائياً): ','সিঙ্ক ব্যর্থ (আবার চেষ্টা হবে): ')+(e.message||e))}
+}
+$('saveSync').onclick=()=>{let c=syncCfg();let u=$('syncUrl').value.trim();if(u&&!/^https:\/\/script\.google\.com\//.test(u)){alert(tr('الرابط يجب أن يبدأ بـ https://script.google.com/','লিংক https://script.google.com/ দিয়ে শুরু হতে হবে'));return}if(u!==c.url)c.synced={};c.url=u;c.token=$('syncToken').value.trim();saveCfg(c);syncNow(true)};
+$('syncNowBtn').onclick=()=>syncNow(true);
+window.addEventListener('online',()=>syncNow(false));window.addEventListener('offline',()=>updateSyncUI());
+setInterval(()=>syncNow(false),120000);setTimeout(()=>syncNow(false),3000);
+
+/* ===== التثبيت والعمل بدون إنترنت ===== */
+let installEvt=null;
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installEvt=e;$('installBtn').classList.remove('hidden')});
+$('installBtn').onclick=async()=>{if(!installEvt)return;installEvt.prompt();await installEvt.userChoice;installEvt=null;$('installBtn').classList.add('hidden')};
+window.addEventListener('appinstalled',()=>$('installBtn').classList.add('hidden'));
+if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol)){navigator.serviceWorker.register('./sw.js').catch(()=>{})}
+if(navigator.storage&&navigator.storage.persist){navigator.storage.persist().catch(()=>{})}
+updateSyncUI();
+setLang();render();
+</script>
+</body></html>
